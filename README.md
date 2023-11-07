@@ -1,4 +1,8 @@
 # BioFury
-3DO Homebrew Zombie FPS game. Only NTSC is supported at this time.
+Zombie First Person Shooter homebrew for the 3DO.
 
-Videos: https://www.youtube.com/@retroloveletter
+This was created from a custom built 3DO raycasting engine.
+
+Only NTSC is supported.
+
+You can find videos about this project at: https://www.youtube.com/@retroloveletter
